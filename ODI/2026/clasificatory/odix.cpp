@@ -3,13 +3,13 @@ using namespace std;
 
 int cO = 0, cD = 0, cI = 0;
 
-void sumLetras(char S) {
+void sumLetras(const char S) {
     if (S == 'O') cO++;
     else if (S == 'D') cD++;
     else if (S == 'I') cI++;
 }
 
-void resLetras(char S) {
+void resLetras(const char S) {
     if (S == 'O') cO--;
     else if (S == 'D') cD--;
     else if (S == 'I') cI--;
@@ -43,7 +43,7 @@ void solve() {
 
 int main() {
     ios_base::sync_with_stdio(0);
-    cin.tie(0); cout.tie(0);
+    cin.tie(nullptr); cout.tie(nullptr);
     int tc = 1;
     for (int t = 1; t <= tc; t++) {
         cerr << "Case #" << t << ": ";
